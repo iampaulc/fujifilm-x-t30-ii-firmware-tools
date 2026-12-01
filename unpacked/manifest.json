@@ -1,0 +1,30 @@
+{
+  "model": "X-T30-II",
+  "slug": "x-t30-ii",
+  "processor": "Unknown",
+  "file": "FWUP0029.DAT",
+  "version": "2.04",
+  "kind": 6,
+  "status": "READ-ONLY",
+  "sha256": "723220a2c3781fa10585b1ed173a4df89aefe6208880f96fca97527bf398862c",
+  "streams": [
+    {
+      "file": "stream_00_0x260274.bin",
+      "offsetHex": "0x260274",
+      "wordBits": 32,
+      "baseHex": "0x1021000",
+      "entryHex": "0x129c168",
+      "gzName": "stream_00_0x260274.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_01_0x600274.bin",
+      "offsetHex": "0x600274",
+      "wordBits": 32,
+      "baseHex": "0x1e12000",
+      "entryHex": "0x1e21588",
+      "gzName": "stream_01_0x600274.c.gz",
+      "funcs": 1
+    }
+  ]
+}
